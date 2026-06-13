@@ -1,0 +1,26 @@
+# Lista gier planszowych do sledzenia
+# Dla kazdej gry podaj nazwe i opcjonalnie URLe do konkretnych ofert
+
+games:
+  - name: "Gloomhaven: Jaws of the Lion"
+    ceneo_url: ""
+    allegro_url: ""
+
+  - name: "Terraformacja Marsa"
+    ceneo_url: ""
+    allegro_url: ""
+
+  - name: "Catan"
+    ceneo_url: ""
+    allegro_url: ""
+
+  - name: "Wingspan"
+    ceneo_url: ""
+    allegro_url: ""
+
+# Ustawienia globalne
+settings:
+  check_interval_hours: 6
+  notify_on_price_drop: true
+  price_drop_threshold_percent: 10
+  output_file: "data/prices.csv"
